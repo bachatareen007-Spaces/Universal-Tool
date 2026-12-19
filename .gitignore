@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+output/
+.env.local
+.env*.local
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+public/music/*.wav
+public/sfx/*.wav
+public/fonts/
+episodes/*
+!episodes/demo/
+!episodes/.gitkeep
+.remotion-cache/
+render-status.json

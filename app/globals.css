@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0b0f17;
+  --color-panel: #121826;
+  --color-panel2: #19212f;
+  --color-line: #263044;
+  --color-brand: #7c5cff;
+  --color-brand2: #22d3ee;
+}
+
+html, body { background: var(--color-ink); color: #e6e9f2; }
+body { font-family: "Segoe UI", Inter, system-ui, sans-serif; }
+
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-3 py-2 text-sm font-semibold transition disabled:opacity-40 disabled:cursor-not-allowed; }
+@utility btn-primary { @apply btn bg-brand text-white hover:bg-[#6a4af0] shadow-lg shadow-brand/20; }
+@utility btn-big { @apply btn-primary px-5 py-3 text-base; }
+@utility btn-ghost { @apply btn bg-panel2 text-slate-200 hover:bg-[#222c3e] border border-line; }
+@utility btn-danger { @apply btn bg-red-500/15 text-red-300 hover:bg-red-500/25 border border-red-500/30; }
+@utility input { @apply w-full rounded-lg bg-[#0e1420] border border-line px-3 py-2 text-sm text-slate-100 placeholder:text-slate-500 outline-none focus:border-brand; }
+@utility card { @apply rounded-xl bg-panel border border-line; }
+@utility label { @apply text-xs font-semibold uppercase tracking-wide text-slate-400; }

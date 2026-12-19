@@ -1,0 +1,301 @@
+{
+  "id": "demo",
+  "title": "Why Ants Survive Any Fall",
+  "createdAt": "2026-12-19T00:00:00.000Z",
+  "updatedAt": "2026-12-19T00:00:00.000Z",
+  "fps": 30,
+  "style": {
+    "archetype": "stick-figure",
+    "name": "Stick-Figure Explainer",
+    "visualMode": "stick",
+    "aspect": "16:9",
+    "wpm": 165,
+    "avgCutSeconds": 4.5,
+    "hookPattern": "Relatable question → surprising answer promise",
+    "captionStyle": "subtitle",
+    "grade": "none",
+    "headingFont": "sans",
+    "accent": "#f5b700",
+    "background": "#fbfaf5",
+    "showYearBadges": false,
+    "kenBurns": false,
+    "filmGrain": false,
+    "source": "preset"
+  },
+  "script": "# The Big Question\nWhy does a tiny ant survive a fall that would hurt a human? It sounds impossible, but the answer is surprisingly simple.\n\n# Size Changes Everything\nImagine shrinking yourself down to the size of an ant. Your weight drops much faster than your surface area. Air resistance wins, and you float down gently.\n\nAn ant weighs 3 milligrams while a person weighs 70000000 milligrams.\n\n> Nature uses the laws of physics, not luck. — A curious scientist\n\n# A Journey Across the World\n[map: London 51.507 -0.128, Cairo 30.044 31.236, Mumbai 19.076 72.877]\nFrom London to Cairo to Mumbai, every insect on the planet plays by these same rules.\n\n# The Takeaway\nSo next time you see an ant fall, don't panic. Small creatures live in a completely different physical world. Thanks for watching!",
+  "scenes": [
+    {
+      "id": "smxuuo5e1q2021",
+      "kind": "title",
+      "text": "",
+      "title": "Why Ants Survive Any Fall",
+      "keywords": [
+        "Ants Survive Any",
+        "Fall"
+      ],
+      "durationInFrames": 90
+    },
+    {
+      "id": "smxuuo5e2j0mg2",
+      "kind": "chapter",
+      "text": "",
+      "title": "The Big Question",
+      "chapter": "The Big Question",
+      "keywords": [
+        "Big Question"
+      ],
+      "durationInFrames": 75
+    },
+    {
+      "id": "smxuuo5e28dg93",
+      "kind": "stick",
+      "text": "Why does a tiny ant survive a fall that would hurt a human?",
+      "chapter": "The Big Question",
+      "keywords": [
+        "human",
+        "tiny",
+        "fall"
+      ],
+      "durationInFrames": 152,
+      "stick": {
+        "emotion": "thinking",
+        "gesture": "think",
+        "characters": 1,
+        "label": "human"
+      }
+    },
+    {
+      "id": "smxuuo5e3e1z84",
+      "kind": "stick",
+      "text": "It sounds impossible, but the answer is surprisingly simple.",
+      "chapter": "The Big Question",
+      "keywords": [
+        "impossible",
+        "answer",
+        "simple"
+      ],
+      "durationInFrames": 109,
+      "stick": {
+        "emotion": "surprised",
+        "gesture": "idle",
+        "characters": 1,
+        "label": "impossible"
+      }
+    },
+    {
+      "id": "smxuuo5e42szx5",
+      "kind": "chapter",
+      "text": "",
+      "title": "Size Changes Everything",
+      "chapter": "Size Changes Everything",
+      "keywords": [
+        "Changes Everything",
+        "size"
+      ],
+      "durationInFrames": 75
+    },
+    {
+      "id": "smxuuo5e49t656",
+      "kind": "stick",
+      "text": "Imagine shrinking yourself down to the size of an ant.",
+      "chapter": "Size Changes Everything",
+      "keywords": [
+        "imagine",
+        "size",
+        "ant"
+      ],
+      "durationInFrames": 120,
+      "stick": {
+        "emotion": "thinking",
+        "gesture": "think",
+        "characters": 1,
+        "label": "imagine"
+      }
+    },
+    {
+      "id": "smxuuo5e4tg9e7",
+      "kind": "stick",
+      "text": "Your weight drops much faster than your surface area.",
+      "chapter": "Size Changes Everything",
+      "keywords": [
+        "surface",
+        "weight",
+        "faster"
+      ],
+      "durationInFrames": 109,
+      "stick": {
+        "emotion": "neutral",
+        "gesture": "idle",
+        "characters": 1,
+        "label": "surface"
+      }
+    },
+    {
+      "id": "smxuuo5e4kmrf8",
+      "kind": "stick",
+      "text": "Air resistance wins, and you float down gently.",
+      "chapter": "Size Changes Everything",
+      "keywords": [
+        "resistance",
+        "float",
+        "wins"
+      ],
+      "durationInFrames": 98,
+      "stick": {
+        "emotion": "happy",
+        "gesture": "celebrate",
+        "characters": 1,
+        "label": "resistance"
+      }
+    },
+    {
+      "id": "smxuuo5e42w8f9",
+      "kind": "diagram",
+      "text": "An ant weighs 3 milligrams while a person weighs 70000000 milligrams.",
+      "chapter": "Size Changes Everything",
+      "keywords": [
+        "milligrams",
+        "weighs",
+        "person"
+      ],
+      "durationInFrames": 131,
+      "diagram": {
+        "type": "bars",
+        "items": [
+          {
+            "label": "Item 1",
+            "value": 3
+          },
+          {
+            "label": "Item 2",
+            "value": 70000000
+          }
+        ]
+      }
+    },
+    {
+      "id": "smxuuo5e45b7310",
+      "kind": "quote",
+      "text": "Nature uses the laws of physics, not luck.",
+      "chapter": "Size Changes Everything",
+      "keywords": [
+        "physics",
+        "nature",
+        "uses"
+      ],
+      "durationInFrames": 98,
+      "quote": {
+        "text": "Nature uses the laws of physics, not luck.",
+        "author": "A curious scientist"
+      }
+    },
+    {
+      "id": "smxuuo5e40vd711",
+      "kind": "chapter",
+      "text": "",
+      "title": "A Journey Across the World",
+      "chapter": "A Journey Across the World",
+      "keywords": [
+        "Journey Across"
+      ],
+      "durationInFrames": 75
+    },
+    {
+      "id": "smxuuo5e42mmh12",
+      "kind": "map",
+      "text": "From London to Cairo to Mumbai, every insect on the planet plays by these same rules.",
+      "chapter": "A Journey Across the World",
+      "keywords": [
+        "London",
+        "Cairo",
+        "Mumbai"
+      ],
+      "durationInFrames": 185,
+      "map": {
+        "points": [
+          {
+            "name": "London",
+            "lat": 51.507,
+            "lon": -0.128
+          },
+          {
+            "name": "Cairo",
+            "lat": 30.044,
+            "lon": 31.236
+          },
+          {
+            "name": "Mumbai",
+            "lat": 19.076,
+            "lon": 72.877
+          }
+        ]
+      }
+    },
+    {
+      "id": "smxuuo5e41rjq13",
+      "kind": "chapter",
+      "text": "",
+      "title": "The Takeaway",
+      "chapter": "The Takeaway",
+      "keywords": [
+        "Takeaway"
+      ],
+      "durationInFrames": 75
+    },
+    {
+      "id": "smxuuo5e48yum14",
+      "kind": "stick",
+      "text": "So next time you see an ant fall, don't panic.",
+      "chapter": "The Takeaway",
+      "keywords": [
+        "panic",
+        "fall",
+        "ant"
+      ],
+      "durationInFrames": 120,
+      "stick": {
+        "emotion": "scared",
+        "gesture": "point",
+        "characters": 1,
+        "label": "panic"
+      }
+    },
+    {
+      "id": "smxuuo5e45bhs15",
+      "kind": "stick",
+      "text": "Small creatures live in a completely different physical world. Thanks for watching!",
+      "chapter": "The Takeaway",
+      "keywords": [
+        "creatures",
+        "different",
+        "physical"
+      ],
+      "durationInFrames": 141,
+      "stick": {
+        "emotion": "neutral",
+        "gesture": "idle",
+        "characters": 1,
+        "label": "creatures"
+      }
+    }
+  ],
+  "voice": {
+    "provider": "edge",
+    "voice": "en-US-AndrewNeural",
+    "rate": 1
+  },
+  "music": {
+    "id": "builtin-ambient",
+    "title": "Drift (Ambient Pad)",
+    "src": "/music/ambient.wav",
+    "credit": "Universal Video Tool (procedural, royalty-free)",
+    "license": "CC0"
+  },
+  "mix": {
+    "voice": 1,
+    "music": 0.35,
+    "sfx": 0.5,
+    "ducking": true,
+    "duckTo": 0.35
+  }
+}
